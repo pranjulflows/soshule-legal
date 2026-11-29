@@ -29,16 +29,16 @@
 <main>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Soshule, by Pranjul Dhiman. Effective 21 November 2026, updated 24 November 2026.</p>
+<p class="meta">Soshule, by Pranjul Dhiman. Effective 21 November 2026, updated 29 November 2026.</p>
 
-<p>Soshule helps you plan Instagram Reels and X posts, reminds you when it's time to post, and coaches you as you grow. This policy explains what information Soshule handles, why, who else is involved, and the choices you have. We've tried to write it in plain language.</p>
+<p>Soshule helps you plan posts for Instagram, YouTube, X, LinkedIn, Threads and Facebook, reminds you when it's time to post, and coaches you as you grow. This policy explains what information Soshule handles, why, who else is involved, and the choices you have. We've tried to write it in plain language.</p>
 
 <div class="summary">
 <h2>The short version</h2>
 <ul>
   <li>We collect what Soshule needs to work: your Google sign-in details, your setup answers and the posts you schedule.</li>
   <li><strong>Your videos never leave your phone.</strong> Soshule doesn't upload them.</li>
-  <li><strong>Soshule never posts for you</strong> and never asks for your Instagram or X password.</li>
+  <li><strong>Soshule never posts for you</strong> and never asks for the password to any of your social media accounts.</li>
   <li>When you use the coach or the writing help, your message goes to an AI provider to write the answer. We don't keep coach conversations.</li>
   <li>No ads, no selling your data, no analytics or tracking tools.</li>
   <li>You can delete your account and everything in it from the app, any time.</li>
@@ -53,7 +53,7 @@
 <h3>When you set up your plan</h3>
 <ul>
   <li>The name you'd like to be called</li>
-  <li>Where you post (Instagram, X or both), what you post about, your goal and how much time you have each week</li>
+  <li>Where you post (any of Instagram, YouTube, X, LinkedIn, Threads and Facebook), what you post about, your goal and how much time you have each week</li>
   <li>A writing sample, if you choose to give one, and the three words that describe your writing voice</li>
   <li>Your phone's time zone, so reminders arrive at the right local time</li>
   <li>How far you got through setup, so you can pick up where you left off</li>
@@ -61,10 +61,20 @@
 
 <h3>When you schedule a post</h3>
 <ul>
-  <li>The caption, or each post of an X thread</li>
+  <li>Where it's going (for example a YouTube Short or a LinkedIn post)</li>
+  <li>Its words: the caption, the YouTube title and description, the post's text, or each post of an X or Threads thread</li>
   <li>When it's scheduled, in your time zone</li>
   <li>Its status (scheduled, done, missed or deleted) and whether it has a video. <strong>The video itself stays on your phone.</strong></li>
 </ul>
+
+<h3>On each phone you sign in on</h3>
+<p>So a reminder still reaches you if one phone misses it, we keep a short record for each phone signed in to your account:</p>
+<ul>
+  <li>An identifier Soshule makes for the phone, and a push token from Firebase Cloud Messaging that lets us send it a reminder</li>
+  <li>Whether it's Android or iOS, the app version, the phone's time zone and whether notifications are allowed</li>
+  <li>When the app was last opened on it, and which reminders were sent to it</li>
+</ul>
+<p>A phone's record is removed when you sign out on it, when you delete your account, or after 60 days without the app being opened there.</p>
 
 <h3>When you use the coach or writing help</h3>
 <p>The coach, "Write hooks for me", "Make it punchier" and "Learn my voice" send what you typed to an AI provider (see section 3), along with the context needed to answer well: your name, niche, goal, time per week, writing-voice words and open plan tasks. We count how many of these requests you make each day, so everyone gets a fair daily limit. <strong>We don't store your coach conversations</strong> on our servers.</p>
@@ -73,7 +83,7 @@
 <p>Some information is kept only on your device and never sent to us:</p>
 <ul>
   <li>The videos you pick for Reels, and their preview images. Soshule uses Android's photo picker, so it only sees the clips you choose.</li>
-  <li>Your reminders, which your phone schedules itself.</li>
+  <li>The reminders your phone sets for itself. (The backup reminder our server sends is in section 3.)</li>
   <li>Your sign-in session, kept in your phone's encrypted storage.</li>
   <li>A copy of your posts and setup, so the app works without a signal.</li>
 </ul>
@@ -84,22 +94,29 @@
   <tr><th>Provider</th><th>What for</th><th>What they receive</th></tr>
   <tr><td>Supabase</td><td>Our database and server functions. Data is stored in India (Mumbai region).</td><td>Everything in section 1</td></tr>
   <tr><td>Google</td><td>Sign in with Google</td><td>Your sign-in request</td></tr>
+  <tr><td>Google (Firebase Cloud Messaging)</td><td>Delivers backup reminders to your phones</td><td>Each phone's push token and, for each reminder, which post is due and where. Never the post's words.</td></tr>
   <tr><td>OpenRouter</td><td>The first route for the coach and writing help: it passes each request to an AI model, only on providers that don't keep requests or use them for training</td><td>Coach and writing-help requests (section 1)</td></tr>
   <tr><td>Anthropic</td><td>Reads your writing voice, and backs up the coach if OpenRouter is unavailable</td><td>Your writing sample; coach requests only when used as a backup</td></tr>
   <tr><td>Google (Gemini)</td><td>A further backup for the coach</td><td>Coach requests, only when used as a backup</td></tr>
   <tr><td>OpenAI</td><td>A last backup for the coach</td><td>Coach requests, only when used as a backup</td></tr>
 </table>
-<p>Each provider handles your information under its own terms for business customers. Their privacy policies: <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://openrouter.ai/privacy">OpenRouter</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>.</p>
+<p>Each provider handles your information under its own terms for business customers. Their privacy policies: <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://openrouter.ai/privacy">OpenRouter</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>.</p>
 
 <h3>When you post</h3>
-<p>When you tap "Post it now", Soshule opens Instagram or X on your phone with your video or text, and copies your caption so you can paste it. What you then post is handled by Instagram or X under their own privacy policies. Soshule isn't affiliated with Instagram, Meta, X or X Corp.</p>
+<p>When you tap "Post it now", Soshule hands the post to the platform's own app on your phone, and copies its words so you can paste them:</p>
+<ul>
+  <li><strong>Instagram, Facebook and YouTube videos:</strong> the app opens with your video. The caption or title is copied for you to paste.</li>
+  <li><strong>Facebook and LinkedIn posts:</strong> the app's composer opens with your text in it.</li>
+  <li><strong>X and Threads:</strong> your text goes in a link to x.com or threads.com, which opens the app if it's installed, or the website in your browser if not. For a thread, the first post is filled in and the rest are copied. LinkedIn works the same way when its app isn't installed.</li>
+</ul>
+<p>This goes straight from your phone to the platform, not through us. What you then post is handled by that platform under its own privacy policy. Soshule isn't affiliated with Instagram, Facebook, Threads or Meta, YouTube or Google, X or X Corp., or LinkedIn.</p>
 
 <h3>When the law requires it</h3>
 <p>We may disclose information if we're legally required to, for example by a court order, or to protect the safety of our users or others.</p>
 
 <h2>4. How we use your information</h2>
 <ul>
-  <li>To run the app: build your plan, save your posts, sync them between your phone and your account, and remind you at the right time.</li>
+  <li>To run the app: build your plan, save your posts, sync them between your phones and your account, and remind you at the right time, with a backup reminder to your other phones.</li>
   <li>To give coaching and writing help that fits your niche and voice.</li>
   <li>To keep the service fair and working: daily limits on AI requests, and fixing errors.</li>
 </ul>
@@ -113,7 +130,7 @@
 <p>Soshule doesn't ask for your location, contacts, camera, microphone or full storage access.</p>
 
 <h2>6. How long we keep it, and deleting it</h2>
-<p>We keep your information while you have a Soshule account. You can delete your account at any time in the app: <strong>Today → Settings → Delete account</strong>. This immediately deletes your account, setup answers, posts and request counts from our database, and the copy on your phone. Copies in our hosting provider's routine backups expire within 7 days.</p>
+<p>We keep your information while you have a Soshule account. You can delete your account at any time in the app: <strong>Today → Settings → Delete account</strong>. This immediately deletes your account, setup answers, posts, phone records and request counts from our database, and the copy on your phone. Copies in our hosting provider's routine backups expire within 7 days.</p>
 <p>If you can't open the app, you can <a href="delete-account.html">ask us to delete your account</a>.</p>
 
 <h2>7. Security</h2>
