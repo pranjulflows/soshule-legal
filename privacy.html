@@ -29,7 +29,7 @@
 <main>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Soshule, by Pranjul Dhiman. Effective 21 November 2026, updated 29 November 2026.</p>
+<p class="meta">Soshule, by Pranjul Dhiman. Effective 21 November 2026, updated 1 December 2026.</p>
 
 <p>Soshule helps you plan posts for Instagram, YouTube, X, LinkedIn, Threads and Facebook, reminds you when it's time to post, and coaches you as you grow. This policy explains what information Soshule handles, why, who else is involved, and the choices you have. We've tried to write it in plain language.</p>
 
@@ -40,6 +40,8 @@
   <li><strong>Your videos never leave your phone.</strong> Soshule doesn't upload them.</li>
   <li><strong>Soshule never posts for you</strong> and never asks for the password to any of your social media accounts.</li>
   <li>When you use the coach or the writing help, your message goes to an AI provider to write the answer. We don't keep coach conversations.</li>
+  <li>Stats are counted from the posts you schedule and the follower counts you choose to type in. Soshule never makes up a number.</li>
+  <li>If you choose to connect an Instagram Business or Creator account, Soshule reads its numbers (followers, reach, views, and how your recent Reels did) to show them in Stats. It can't post, and it doesn't read your messages. Disconnecting deletes them.</li>
   <li>No ads, no selling your data, no analytics or tracking tools.</li>
   <li>You can delete your account and everything in it from the app, any time.</li>
 </ul>
@@ -67,6 +69,9 @@
   <li>Its status (scheduled, done, missed or deleted) and whether it has a video. <strong>The video itself stays on your phone.</strong></li>
 </ul>
 
+<h3>Follower counts you add (optional)</h3>
+<p>Once a week, Soshule asks how many followers you have on each platform you use. If you type a number, we keep it with the platform and the day you counted, so Stats can show how it changes, Grow can show your progress towards a milestone, and the coach can take it into account. If you tap "Not now", that choice stays on your phone for the week. Everything else on the Stats screen (posts planned, done and missed, your streak and the days you post) is counted from the posts you schedule; nothing more is collected for it.</p>
+
 <h3>On each phone you sign in on</h3>
 <p>So a reminder still reaches you if one phone misses it, we keep a short record for each phone signed in to your account:</p>
 <ul>
@@ -76,8 +81,19 @@
 </ul>
 <p>A phone's record is removed when you sign out on it, when you delete your account, or after 60 days without the app being opened there.</p>
 
+<h3>If you connect Instagram (optional)</h3>
+<p>You can connect an Instagram Creator or Business account in <strong>Settings → Connected accounts</strong>. You log in on Meta's own pages, with Instagram or Facebook, and choose the business portfolio your Instagram account belongs to (Meta's name for a business account) and which Instagram account to share. We never see your password. Soshule asks only to read your Instagram profile and its insights, never to post, manage ads or read messages. Once connected, we keep:</p>
+<ul>
+  <li>Your Instagram <strong>username</strong> and <strong>account ID</strong>, the <strong>ID of the business portfolio</strong> you chose, and an ID Meta gives the connection</li>
+  <li>The <strong>access key</strong> Meta issues for that connection, encrypted. It stays on our servers; the app on your phone never receives it.</li>
+  <li>Your <strong>follower count</strong>, once a day, so Stats can show how it changes</li>
+  <li>Your account's totals for the last seven days: <strong>reach, views and profile visits</strong></li>
+  <li>For your 12 most recent Reels: the link to each, when it was posted, the first line of its caption (up to 60 characters), and its <strong>views, reach, likes, comments, saves and shares</strong></li>
+</ul>
+<p>We fetch these from Meta when you open Stats (at most every six hours) and once a day otherwise. Daily follower counts are kept for 400 days; older Reels drop off as new ones are posted.</p>
+
 <h3>When you use the coach or writing help</h3>
-<p>The coach, "Write hooks for me", "Make it punchier" and "Learn my voice" send what you typed to an AI provider (see section 3), along with the context needed to answer well: your name, niche, goal, time per week, writing-voice words and open plan tasks. We count how many of these requests you make each day, so everyone gets a fair daily limit. <strong>We don't store your coach conversations</strong> on our servers.</p>
+<p>The coach, "Write hooks for me", "Make it punchier" and "Learn my voice" send what you typed to an AI provider (see section 3), along with the context needed to answer well: your name, niche, goal, time per week, writing-voice words, open plan tasks and, if you added them, your latest follower count on each platform and the day you counted it. We count how many of these requests you make each day, so everyone gets a fair daily limit. <strong>We don't store your coach conversations</strong> on our servers.</p>
 
 <h2>2. What stays on your phone</h2>
 <p>Some information is kept only on your device and never sent to us:</p>
@@ -95,12 +111,13 @@
   <tr><td>Supabase</td><td>Our database and server functions. Data is stored in India (Mumbai region).</td><td>Everything in section 1</td></tr>
   <tr><td>Google</td><td>Sign in with Google</td><td>Your sign-in request</td></tr>
   <tr><td>Google (Firebase Cloud Messaging)</td><td>Delivers backup reminders to your phones</td><td>Each phone's push token and, for each reminder, which post is due and where. Never the post's words.</td></tr>
+  <tr><td>Meta (Facebook and Instagram)</td><td>Only if you connect an account: runs the login, and sends us the account's numbers</td><td>Requests for your connected account's numbers, made with the access key you granted</td></tr>
   <tr><td>OpenRouter</td><td>The first route for the coach and writing help: it passes each request to an AI model, only on providers that don't keep requests or use them for training</td><td>Coach and writing-help requests (section 1)</td></tr>
   <tr><td>Anthropic</td><td>Reads your writing voice, and backs up the coach if OpenRouter is unavailable</td><td>Your writing sample; coach requests only when used as a backup</td></tr>
   <tr><td>Google (Gemini)</td><td>A further backup for the coach</td><td>Coach requests, only when used as a backup</td></tr>
   <tr><td>OpenAI</td><td>A last backup for the coach</td><td>Coach requests, only when used as a backup</td></tr>
 </table>
-<p>Each provider handles your information under its own terms for business customers. Their privacy policies: <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://openrouter.ai/privacy">OpenRouter</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>.</p>
+<p>Each provider handles your information under its own terms for business customers. Their privacy policies: <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://openrouter.ai/privacy">OpenRouter</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://privacycenter.instagram.com/policy">Instagram</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>.</p>
 
 <h3>When you post</h3>
 <p>When you tap "Post it now", Soshule hands the post to the platform's own app on your phone, and copies its words so you can paste them:</p>
@@ -118,6 +135,7 @@
 <ul>
   <li>To run the app: build your plan, save your posts, sync them between your phones and your account, and remind you at the right time, with a backup reminder to your other phones.</li>
   <li>To give coaching and writing help that fits your niche and voice.</li>
+  <li>To show your own Instagram numbers in Stats, if you connect an account.</li>
   <li>To keep the service fair and working: daily limits on AI requests, and fixing errors.</li>
 </ul>
 <p>We don't use your information to train AI models, and we don't build advertising profiles.</p>
@@ -130,11 +148,12 @@
 <p>Soshule doesn't ask for your location, contacts, camera, microphone or full storage access.</p>
 
 <h2>6. How long we keep it, and deleting it</h2>
-<p>We keep your information while you have a Soshule account. You can delete your account at any time in the app: <strong>Today → Settings → Delete account</strong>. This immediately deletes your account, setup answers, posts, phone records and request counts from our database, and the copy on your phone. Copies in our hosting provider's routine backups expire within 7 days.</p>
+<p>We keep your information while you have a Soshule account. You can delete your account at any time in the app: <strong>Today → Settings → Delete account</strong>. This immediately deletes your account, setup answers, posts, follower counts, phone records, request counts and any connected Instagram account and its numbers from our database, and the copy on your phone. Copies in our hosting provider's routine backups expire within 7 days.</p>
+<p>To delete only your Instagram connection and its numbers, tap <strong>Disconnect</strong> in Settings → Connected accounts; they're deleted straight away. Removing Soshule from your business portfolio in Meta (Business settings → Integrations → Connected apps) does the same: Meta tells us, and we delete them.</p>
 <p>If you can't open the app, you can <a href="delete-account.html">ask us to delete your account</a>.</p>
 
 <h2>7. Security</h2>
-<p>Information travels between the app and our servers over encrypted connections (HTTPS). Our database lets each account read and change only its own information. Your sign-in session is stored in your phone's encrypted storage. No system is perfectly secure, but we work to protect your information and will tell you if a breach affects you, as the law requires.</p>
+<p>Information travels between the app and our servers over encrypted connections (HTTPS). Our database lets each account read and change only its own information. Your sign-in session is stored in your phone's encrypted storage. The access key for a connected Instagram account is encrypted on our servers and never sent to your phone. No system is perfectly secure, but we work to protect your information and will tell you if a breach affects you, as the law requires.</p>
 
 <h2>8. Your choices and rights</h2>
 <p>You can see and change your setup answers in the app (Settings → Redo setup), and delete your account at any time. You can also email us to:</p>
